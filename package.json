@@ -1,0 +1,17 @@
+{
+  "name": "simple-username-password",
+  "version": "1.0.0",
+  "description": "1. Install Node.js and make sure MongoDB is running. 2. Open terminal in `backend`. 3. Run `npm install`. 4. Copy `.env.example` to `.env`. 5. Run `npm run dev`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}
